@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">कॉल ऑडियो संगतता के लिए वैकल्पिक सहायक। स्क्रीन सामग्री नहीं पढ़ता।</string>
+    <string name="crash_title">NeonDialer में अप्रत्याशित त्रुटि</string>
+    <string name="crash_subtitle">आपकी गोपनीयता सुरक्षित है। कोई डेटा इस डिवाइस से बाहर नहीं जाता।</string>
+    <string name="crash_copy">क्रैश लॉग कॉपी करें</string>
+    <string name="crash_copied">क्रैश लॉग कॉपी हो गया</string>
+    <string name="crash_open">NeonDialer खोलें</string>
+    <string name="crash_clear">लॉग साफ़ करें</string>
+    <string name="tab_favorites">पसंदीदा</string>
+    <string name="tab_recents">हाल के</string>
+    <string name="tab_contacts">संपर्क</string>
+    <string name="tab_keypad">कीपैड</string>
+    <string name="filter_all">सभी</string>
+    <string name="filter_missed">मिस्ड</string>
+    <string name="action_call">कॉल</string>
+    <string name="action_video_call">वीडियो कॉल</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">सेटिंग्स</string>
+    <string name="action_full_history">पूरा इतिहास देखें</string>
+    <string name="action_delete_history">इस नंबर का इतिहास हटाएं</string>
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+</resources>

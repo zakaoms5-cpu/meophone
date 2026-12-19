@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">Optionaler Helfer für Anruf-Audio-Kompatibilität. Liest keinen Bildschirminhalt.</string>
+    <string name="crash_title">Unerwarteter Fehler in NeonDialer</string>
+    <string name="crash_subtitle">Deine Privatsphäre bleibt geschützt. Keine Daten verlassen dieses Gerät.</string>
+    <string name="crash_copy">Letztes Absturzprotokoll kopieren</string>
+    <string name="crash_copied">Protokoll kopiert</string>
+    <string name="crash_open">NeonDialer öffnen</string>
+    <string name="crash_clear">Protokoll löschen</string>
+    <string name="tab_favorites">Favoriten</string>
+    <string name="tab_recents">Anrufliste</string>
+    <string name="tab_contacts">Kontakte</string>
+    <string name="tab_keypad">Ziffernblock</string>
+    <string name="filter_all">Alle</string>
+    <string name="filter_missed">Verpasst</string>
+    <string name="action_call">Anrufen</string>
+    <string name="action_video_call">Videoanruf</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">Einstellungen</string>
+    <string name="action_full_history">Gesamten Verlauf anzeigen</string>
+    <string name="action_delete_history">Verlauf dieser Nummer löschen</string>
+    <string name="today">Heute</string>
+    <string name="yesterday">Gestern</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">통화 오디오 호환성을 위한 선택적 도우미입니다. 화면 내용을 읽지 않습니다.</string>
+    <string name="crash_title">NeonDialer에서 예기치 않은 오류가 발생했습니다</string>
+    <string name="crash_subtitle">개인정보는 안전합니다. 어떠한 데이터도 기기 외부로 전송되지 않습니다.</string>
+    <string name="crash_copy">마지막 오류 로그 복사</string>
+    <string name="crash_copied">오류 로그를 복사했습니다</string>
+    <string name="crash_open">NeonDialer 열기</string>
+    <string name="crash_clear">로그 지우기</string>
+    <string name="tab_favorites">즐겨찾기</string>
+    <string name="tab_recents">최근 기록</string>
+    <string name="tab_contacts">연락처</string>
+    <string name="tab_keypad">키패드</string>
+    <string name="filter_all">전체</string>
+    <string name="filter_missed">부재중</string>
+    <string name="action_call">통화</string>
+    <string name="action_video_call">영상 통화</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">설정</string>
+    <string name="action_full_history">전체 기록 보기</string>
+    <string name="action_delete_history">이 번호 기록 삭제</string>
+    <string name="today">오늘</string>
+    <string name="yesterday">어제</string>
+</resources>

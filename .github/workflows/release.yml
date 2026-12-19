@@ -1,0 +1,110 @@
+name: Release APK & AAB
+
+on:
+  push:
+    tags:
+      - 'v*'
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Release tag (e.g. v1.0.0)'
+        required: true
+        default: 'v1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make gradlew executable
+        run: chmod +x ./gradlew
+
+      - name: Run unit tests
+        run: ./gradlew :app:testDebugUnitTest --tests "com.neondialer.app.logic.*"
+
+      - name: Prepare signing keystore
+        id: keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          KS_PATH="${{ github.workspace }}/my-upload-key.jks"
+          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$STORE_PASSWORD" ] && [ -n "$KEY_PASSWORD" ]; then
+            echo "$KEYSTORE_BASE64" | base64 --decode > "$KS_PATH"
+            echo "signed_mode=upload" >> "$GITHUB_OUTPUT"
+            echo "store_pass=$STORE_PASSWORD" >> "$GITHUB_OUTPUT"
+            echo "key_pass=$KEY_PASSWORD" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Signing secrets not set; generating temporary CI keystore so APK/AAB can still be tested."
+            keytool -genkeypair -noprompt \
+              -keystore "$KS_PATH" \
+              -alias upload \
+              -keyalg RSA -keysize 2048 -validity 3650 \
+              -storepass neondialer-ci \
+              -keypass neondialer-ci \
+              -dname "CN=NeonDialer CI,O=NeonDialer,C=US"
+            echo "signed_mode=temporary" >> "$GITHUB_OUTPUT"
+            echo "store_pass=neondialer-ci" >> "$GITHUB_OUTPUT"
+            echo "key_pass=neondialer-ci" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build Release APK & AAB
+        env:
+          KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
+          STORE_PASSWORD: ${{ steps.keystore.outputs.store_pass }}
+          KEY_PASSWORD: ${{ steps.keystore.outputs.key_pass }}
+        run: ./gradlew :app:assembleRelease :app:bundleRelease
+
+      - name: Clean up keystore
+        if: always()
+        run: rm -f "${{ github.workspace }}/my-upload-key.jks"
+
+      - name: Upload workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: neondialer-release
+          path: |
+            app/build/outputs/apk/release/*.apk
+            app/build/outputs/bundle/release/*.aab
+
+      - name: Resolve release tag
+        id: tag
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "name=${{ github.event.inputs.tag_name }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "release" ]; then
+            echo "name=${{ github.event.release.tag_name }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish APK & AAB to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          generate_release_notes: true
+          body: |
+            NeonDialer Release `${{ steps.tag.outputs.name }}`
+            - Signing: `${{ steps.keystore.outputs.signed_mode }}`
+            - Contains `.apk` (for direct sideloading) and `.aab`.
+          files: |
+            app/build/outputs/apk/release/*.apk
+            app/build/outputs/bundle/release/*.aab

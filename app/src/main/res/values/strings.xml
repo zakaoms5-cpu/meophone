@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">Optional helper that enables call audio routing compatibility. Reads no screen content.</string>
+    <string name="crash_title">NeonDialer hit an unexpected error</string>
+    <string name="crash_subtitle">Your privacy is intact. No data ever leaves this device. You can copy the diagnostic log or reopen NeonDialer.</string>
+    <string name="crash_copy">Copy last crash log</string>
+    <string name="crash_copied">Crash log copied to clipboard</string>
+    <string name="crash_open">Open NeonDialer</string>
+    <string name="crash_clear">Clear log</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_keypad">Keypad</string>
+    <string name="filter_all">All</string>
+    <string name="filter_missed">Missed</string>
+    <string name="action_call">Call</string>
+    <string name="action_video_call">Video call</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_full_history">View full history</string>
+    <string name="action_delete_history">Delete this number\'s history</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+</resources>

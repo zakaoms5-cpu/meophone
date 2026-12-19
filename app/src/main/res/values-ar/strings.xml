@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">مساعد اختياري لتوافق توجيه صوت المكالمات. لا يقرأ محتوى الشاشة.</string>
+    <string name="crash_title">حدث خطأ غير متوقع في NeonDialer</string>
+    <string name="crash_subtitle">خصوصيتك محفوظة بالكامل. لا تغادر أي بيانات جهازك.</string>
+    <string name="crash_copy">نسخ سجل العطل الأخير</string>
+    <string name="crash_copied">تم نسخ سجل العطل</string>
+    <string name="crash_open">فتح NeonDialer</string>
+    <string name="crash_clear">مسح السجل</string>
+    <string name="tab_favorites">المفضلة</string>
+    <string name="tab_recents">الأخيرة</string>
+    <string name="tab_contacts">جهات الاتصال</string>
+    <string name="tab_keypad">لوحة المفاتيح</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_missed">فائتة</string>
+    <string name="action_call">اتصال</string>
+    <string name="action_video_call">مكالمة فيديو</string>
+    <string name="action_whatsapp">واتساب</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_full_history">عرض السجل الكامل</string>
+    <string name="action_delete_history">حذف سجل هذا الرقم</string>
+    <string name="today">اليوم</string>
+    <string name="yesterday">أمس</string>
+</resources>

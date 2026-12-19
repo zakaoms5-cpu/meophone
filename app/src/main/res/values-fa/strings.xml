@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">دستیار اختیاری برای سازگاری ضبط صدا. هیچ محتوایی از صفحه خوانده نمی‌شود.</string>
+    <string name="crash_title">خطای غیرمنتظره در NeonDialer</string>
+    <string name="crash_subtitle">حریم خصوصی شما حفظ شده است. هیچ داده‌ای از دستگاه خارج نمی‌شود.</string>
+    <string name="crash_copy">کپی گزارش آخرین خطا</string>
+    <string name="crash_copied">گزارش خطا کپی شد</string>
+    <string name="crash_open">باز کردن NeonDialer</string>
+    <string name="crash_clear">پاک کردن گزارش</string>
+    <string name="tab_favorites">علاقه‌مندی‌ها</string>
+    <string name="tab_recents">اخیر</string>
+    <string name="tab_contacts">مخاطبین</string>
+    <string name="tab_keypad">شماره‌گیر</string>
+    <string name="filter_all">همه</string>
+    <string name="filter_missed">از دست رفته</string>
+    <string name="action_call">تماس</string>
+    <string name="action_video_call">تماس تصویری</string>
+    <string name="action_whatsapp">واتساپ</string>
+    <string name="action_settings">تنظیمات</string>
+    <string name="action_full_history">مشاهده تاریخچه کامل</string>
+    <string name="action_delete_history">حذف تاریخچه این شماره</string>
+    <string name="today">امروز</string>
+    <string name="yesterday">دیروز</string>
+</resources>

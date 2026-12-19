@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">通話音声互換のための任意ヘルパーです。画面内容は読み取りません。</string>
+    <string name="crash_title">NeonDialer で予期しないエラーが発生しました</string>
+    <string name="crash_subtitle">プライバシーは保護されています。データが端末外に出ることはありません。</string>
+    <string name="crash_copy">クラッシュログをコピー</string>
+    <string name="crash_copied">ログをコピーしました</string>
+    <string name="crash_open">NeonDialer を開く</string>
+    <string name="crash_clear">ログを消去</string>
+    <string name="tab_favorites">お気に入り</string>
+    <string name="tab_recents">履歴</string>
+    <string name="tab_contacts">連絡先</string>
+    <string name="tab_keypad">キーパッド</string>
+    <string name="filter_all">すべて</string>
+    <string name="filter_missed">不在着信</string>
+    <string name="action_call">発信</string>
+    <string name="action_video_call">ビデオ通話</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">設定</string>
+    <string name="action_full_history">すべての履歴を見る</string>
+    <string name="action_delete_history">この番号の履歴を削除</string>
+    <string name="today">今日</string>
+    <string name="yesterday">昨日</string>
+</resources>

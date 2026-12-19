@@ -1,0 +1,6 @@
+{
+  "name": "NeonDialer",
+  "description": "Offline, privacy-first phone and dialer app with an iOS 26-style Liquid Glass interface, customizable keypad skins, and multi-language RTL/LTR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">用于通话音频兼容的可选助手。不读取任何屏幕内容。</string>
+    <string name="crash_title">NeonDialer 遇到意外错误</string>
+    <string name="crash_subtitle">您的隐私安全无虞。任何数据都不会离开本设备。</string>
+    <string name="crash_copy">复制上次崩溃日志</string>
+    <string name="crash_copied">日志已复制到剪贴板</string>
+    <string name="crash_open">打开 NeonDialer</string>
+    <string name="crash_clear">清除日志</string>
+    <string name="tab_favorites">收藏</string>
+    <string name="tab_recents">通话记录</string>
+    <string name="tab_contacts">联系人</string>
+    <string name="tab_keypad">拨号盘</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_missed">未接</string>
+    <string name="action_call">拨打</string>
+    <string name="action_video_call">视频通话</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">设置</string>
+    <string name="action_full_history">查看完整记录</string>
+    <string name="action_delete_history">删除此号码记录</string>
+    <string name="today">今天</string>
+    <string name="yesterday">昨天</string>
+</resources>

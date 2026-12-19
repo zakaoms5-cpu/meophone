@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeonDialer</string>
+    <string name="recording_helper_description">د زنګ غږ مطابقت لپاره اختیاري مرستندوی. د سکرین مینځپانګه نه لولي.</string>
+    <string name="crash_title">په NeonDialer کې ناڅاپي تېروتنه</string>
+    <string name="crash_subtitle">ستاسو محرمیت خوندي دی. هېڅ معلومات له وسیلې نه وځي.</string>
+    <string name="crash_copy">وروستی کریش راپور کاپي کړئ</string>
+    <string name="crash_copied">راپور کاپي شو</string>
+    <string name="crash_open">NeonDialer پرانیزئ</string>
+    <string name="crash_clear">راپور پاک کړئ</string>
+    <string name="tab_favorites">خوښ شوي</string>
+    <string name="tab_recents">وروستي</string>
+    <string name="tab_contacts">اړیکې</string>
+    <string name="tab_keypad">کیپیډ</string>
+    <string name="filter_all">ټول</string>
+    <string name="filter_missed">له لاسه وتلي</string>
+    <string name="action_call">زنګ</string>
+    <string name="action_video_call">ویډیو زنګ</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_settings">تنظیمات</string>
+    <string name="action_full_history">بشپړ تاریخ وګورئ</string>
+    <string name="action_delete_history">د دې شمېرې تاریخ پاک کړئ</string>
+    <string name="today">نن</string>
+    <string name="yesterday">پرون</string>
+</resources>
